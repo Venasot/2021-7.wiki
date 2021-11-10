@@ -1,5 +1,9 @@
 # Introduction
-Group member: Huayulu Wangjiayi Huwangjing Luwenxiu
+Group member: 
+[Hu Wangjing](https://github.com/huwangjing/de.git)
+[Wang jiayi](https://github.com/danhuhangs/menoo.git)
+[Lu wenxiu](https://github.com/lbwjxt/BAI.git)
+[Hua yulu](https://github.com/Venasot/submit-work)
 
 # Iteration1
 ======================
@@ -25,7 +29,7 @@ Written with [StackEdit](https://stackedit.io/).
 
 [iteration2](https://github.com/Venasot/submit-work)
 
-# [iteration3] risk regiser & resource requirement
+# [iteration3] Works are in the link below
 (https://github.com/Venasot/e-shpoing.git)
 
 
