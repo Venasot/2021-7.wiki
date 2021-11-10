@@ -14,9 +14,12 @@ Susan Miler | Director of operations department | Developer | L | H | 1. Respons
 Alicia Scott | CEO | Sponsor | H | H | Have the right to decide everything. |
 Mona Hall | Director of Marketing Department | Developer | L | H | Determine the demand, competitors and potential customers for the company's products and services, and develop pricing strategies to maximize company profits and customer satisfaction. Supervise product development and develop new products or services according to customer requirements. |
 
-# [iteration] personas
+# personas 
+Written with [StackEdit](https://stackedit.io/).
+![avatar]![截屏2021-09-24 下午4.07.39.png](https://i.loli.net/2021/09/24/l9ymguPpfVCJMYx.png)
+![avatar]![WechatIMG951.png](https://i.loli.net/2021/09/24/id8rKvAQCUJYe4l.png)
+![avatar]![截屏2021-09-24 下午5.06.32.png](https://i.loli.net/2021/09/24/TrP1Njmu4fgVxGX.png)
 
-(https://stackedit.io/app#)
 
 # Iteration2  Gantt chart
 
