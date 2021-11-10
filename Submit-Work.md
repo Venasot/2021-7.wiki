@@ -1,8 +1,10 @@
-1.
-**Stakeholder Register ZYU**
+# Introduction
+Group member: Huayulu Wangjiayi Huwangjing Luwenxiu
+
+# Iteration1
 ======================
 
-This is a complet stakeholder register for your project .
+This is the first  stakeholder register for our project .
 
 Name | Title | Role |  Power | Interest | Requirement
 -------|--------|---------|---------|---------|---------|
@@ -12,4 +14,7 @@ Susan Miler | Director of operations department | Developer | L | H | 1. Respons
 Alicia Scott | CEO | Sponsor | H | H | Have the right to decide everything. |
 Mona Hall | Director of Marketing Department | Developer | L | H | Determine the demand, competitors and potential customers for the company's products and services, and develop pricing strategies to maximize company profits and customer satisfaction. Supervise product development and develop new products or services according to customer requirements. |
 
-2.[iteration](https://stackedit.io/app#)
+[iteration](https://stackedit.io/app#)
+
+# Iteration2
+
