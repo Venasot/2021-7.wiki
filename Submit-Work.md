@@ -33,7 +33,6 @@ Written with [StackEdit](https://stackedit.io/).
 (https://github.com/Venasot/e-shpoing.git)
 (https://github.com/Venasot/ttttm.git)
 
-
 **User Acceptance Tests**
 ======================
 
