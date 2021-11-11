@@ -23,5 +23,11 @@ Some files need to be downloaded by the teacher, thank you!
 
 
 # Homework
+Stakeholder Register
+
 [Week1](https://github.com/Venasot/2021-7/blob/main/week1.png)
+
+Three (3) different personas (fictional characters)
+
+
 
