@@ -39,9 +39,10 @@ Some files need to be downloaded by the teacher, thank you!
 
 # Resource Requirement List 
 
-
+[Week3](https://github.com/Venasot/2021-7/blob/main/resource_needs.docx)
 
 # Gantt chart
+
 [Week 4](https://github.com/Venasot/2021-7/blob/main/Agile%20Gantt%20chart-3.xlsx)
 
 # Risk Register
