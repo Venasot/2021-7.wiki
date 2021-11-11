@@ -46,6 +46,7 @@ Some files need to be downloaded by the teacher, thank you!
 [Week 4](https://github.com/Venasot/2021-7/blob/main/Agile%20Gantt%20chart-3.xlsx)
 
 # Risk Register
+[Week6](https://github.com/Venasot/2021-7/blob/main/risk_register.docx)
 
 # User Acceptance Test Results template
 
