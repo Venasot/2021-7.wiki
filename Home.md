@@ -1,2 +1,19 @@
-Welcome to the submit-work wiki!
-My work is in the new branch in the wiki.
+# Welcome to our wiki!
+The focus of the project was working as a team. In addition, learning to trust and depend on one another. We helped and learned from each other.
+
+# Group member
+# Vera 
+# Nora [(Wang Jiayi)](https://github.com/danhuhangs/menoo.git)
+# Crystal [(Lu Wenxiu)](https://github.com/lbwjxt/BAI.git)
+# Delia [(Hu Wangjing)](https://github.com/huwangjing/de.git)
+
+All uploads are on the main branch, it includes the following:
+
+* Gant chart-The Gant chart was uploaded as an excel file because it contains excel formulas therefore could not be written in a text file.
+* Webpages
+* Images
+Our discussions and write-up throughout the project can be found in the Wiki tab in the team repository.
+
+Some files need to be downloaded by the teacher, thank you!
+
+# Iterations: Project Reports (Group)
