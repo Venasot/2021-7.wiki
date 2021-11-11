@@ -57,3 +57,4 @@ Some files need to be downloaded by the teacher, thank you!
 
 [timpus](https://venasot.github.io/group7-2021/)
 
+[process](https://github.com/Venasot/group7-2021)
