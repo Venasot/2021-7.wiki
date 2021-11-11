@@ -37,3 +37,13 @@ Three (3) different personas (fictional characters)
 
 [Week2-4](https://github.com/Venasot/2021-7/blob/main/index.html.png)
 
+# Resource Requirement List 
+
+[Week3](Resource Requirement List)
+
+# Gantt chart
+
+# Risk Register
+
+# User Acceptance Test Results template
+
