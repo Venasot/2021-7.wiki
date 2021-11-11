@@ -2,7 +2,7 @@
 The focus of the project was working as a team. In addition, learning to trust and depend on one another. We helped and learned from each other.
 
 # Group member
-# Vera 
+# Vera [(Hua Yulu)](https://github.com/Venasot/2021-7)
 # Nora [(Wang Jiayi)](https://github.com/danhuhangs/menoo.git)
 # Crystal [(Lu Wenxiu)](https://github.com/lbwjxt/BAI.git)
 # Delia [(Hu Wangjing)](https://github.com/huwangjing/de.git)
