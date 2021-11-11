@@ -17,6 +17,9 @@ Our discussions and write-up throughout the project can be found in the Wiki tab
 Some files need to be downloaded by the teacher, thank you!
 
 # Iterations: Project Reports (Group)
+
+[Iteration1-3](https://github.com/Venasot/2021-7/blob/main/Group%20Meeting%20Report%20template.docx)
+
 [Iteration1](https://github.com/Venasot/2021-7/blob/main/Group7.docx)
 
 [Iteration2](https://github.com/Venasot/2021-7/blob/main/The%20week%205%20.docx)
