@@ -32,7 +32,7 @@ Some files need to be downloaded by the teacher, thank you!
 
 [Week2-1](https://github.com/Venasot/2021-7/blob/main/BDI3F9PYHRY202%5D%5BP993~JS.png)
 
-[Week2-2](https://github.com/Venasot/2021-7/blob/main/7(7%5DYIP6B%60IXB6W%7B~%7D_FU%24C.png)
+[Week2-2](https://github.com/Venasot/2021-7/blob/main/7.png)
 
 [Week2-3](https://github.com/Venasot/2021-7/blob/main/YYMK0RUP~SBB%5BG%5DXBC~DN2V.png)
 
